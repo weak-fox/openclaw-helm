@@ -1,7 +1,7 @@
 openclaw:
   image:
     repository: ghcr.io/openclaw/openclaw
-    tag: "2026.12.5"
+    tag: "2026.12.6"
   secrets:
     apiKey:
       existingSecret: openclaw-api-key
@@ -10,7 +10,7 @@ openclaw:
     mode: offline
     seedImage:
       repository: ghcr.io/weak-fox/openclaw-offline-seed
-      tag: "v1.0.89-oc-2026.12.5"
+      tag: "v1.0.90-oc-2026.12.6"
       pullPolicy: IfNotPresent
     plugins:
       enabled: true
