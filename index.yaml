@@ -5,6 +5,35 @@ entries:
       artifacthub.io/category: ai-machine-learning
       artifacthub.io/license: MIT
     apiVersion: v2
+    appVersion: 2026.12.8
+    created: "2026-12-11T10:31:52.913831901Z"
+    description: Helm packaging for OpenClaw on Kubernetes with aio-sandbox integration
+      and flexible model/provider configuration.
+    digest: 1c8e4b0372867d8f34bc02d0af880a4d11fe9f8c1c14c365a5fcf56bb10f2188
+    home: https://github.com/weak-fox/openclaw-helm
+    icon: https://raw.githubusercontent.com/weak-fox/openclaw-helm/main/docs/assets/openclaw-logo.svg
+    keywords:
+    - ai
+    - assistant
+    - chatbot
+    - automation
+    - kubernetes
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: weak-fox
+      url: https://github.com/weak-fox
+    name: openclaw
+    sources:
+    - https://github.com/weak-fox/openclaw-helm
+    - https://github.com/openclaw/openclaw
+    type: application
+    urls:
+    - https://github.com/weak-fox/openclaw-helm/releases/download/openclaw-1.0.94/openclaw-1.0.94.tgz
+    version: 1.0.94
+  - annotations:
+      artifacthub.io/category: ai-machine-learning
+      artifacthub.io/license: MIT
+    apiVersion: v2
     appVersion: 2026.12.7
     created: "2026-12-10T08:59:00.605556094Z"
     description: Helm packaging for OpenClaw on Kubernetes with aio-sandbox integration
@@ -2582,4 +2611,4 @@ entries:
     urls:
     - https://github.com/weak-fox/openclaw-helm/releases/download/openclaw-1.0.3/openclaw-1.0.3.tgz
     version: 1.0.3
-generated: "2026-12-10T08:59:00.60591954Z"
+generated: "2026-12-11T10:31:52.914316795Z"
