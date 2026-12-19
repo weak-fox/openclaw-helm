@@ -169,8 +169,8 @@ helm install openclaw ./charts/openclaw -n openclaw \
 
 The example uses:
 - `ghcr.io/agent-infra/sandbox:1.0.0.152`
-- `ghcr.io/openclaw/openclaw:2026.12.15`
-- `ghcr.io/weak-fox/openclaw-offline-seed:v1.0.97-oc-2026.12.15`
+- `ghcr.io/openclaw/openclaw:2026.12.16`
+- `ghcr.io/weak-fox/openclaw-offline-seed:v1.0.98-oc-2026.12.16`
 
 ## Optional: chart-managed API key secret
 
